@@ -1,0 +1,111 @@
+/* ==========================================================================
+   KINETIX LAB — 3-Layer Design Token Spine
+   Product #19 (demo17, 3-Page Hybrid) | Soft Fonts: Utopia + Josefin Sans
+   Themes: sandstone (default) | sage-mist | obsidian-warm
+   ========================================================================== */
+
+:root {
+  --font-display: 'Utopia', 'Georgia', serif;
+  --font-body: 'Josefin Sans', 'Noto Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --text-xs: 0.84rem;
+  --text-sm: 0.96rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.2rem;
+  --text-xl: 1.48rem;
+  --text-2xl: clamp(1.75rem, 2.8vw, 2.38rem);
+  --text-3xl: clamp(2.25rem, 4.1vw, 3.4rem);
+
+  --leading-tight: 1.18;
+  --leading-snug: 1.36;
+  --leading-body: 1.68;
+
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --ease-kinetic: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.25, 0.8, 0.25, 1);
+  --dur-fast: 220ms;
+  --dur-med: 460ms;
+  --dur-slow: 760ms;
+
+  --container-max: 1180px;
+}
+
+/* Theme 1: Sandstone (Default Warm Light) */
+:root,
+[data-theme="sandstone"] {
+  --bg: #F5F2ED;
+  --bg-subtle: #ECE7DF;
+  --surface: #FDFCF9;
+  --surface-tint: #F1ECE4;
+  --fg: #262421;
+  --fg-muted: #5C5750;
+  --fg-soft: #817B73;
+  --border: rgba(38, 36, 33, 0.11);
+  --border-strong: rgba(38, 36, 33, 0.21);
+  --accent: #B45E3B;
+  --accent-hover: #994D2E;
+  --accent-soft: rgba(180, 94, 59, 0.11);
+  --accent-fg: #FDFBF8;
+  --moss: #5E7565;
+  --shadow-soft: 0 16px 40px rgba(38, 36, 33, 0.065);
+  --shadow-card: 0 8px 24px rgba(38, 36, 33, 0.048);
+  --veil-bg: #ECE7DF;
+  --nav-bg: rgba(245, 242, 237, 0.92);
+  --zone-strength: #B45E3B;
+  --zone-cardio: #5E7565;
+  --zone-recovery: #C5A07D;
+}
+
+/* Theme 2: Sage Mist (Cool Botanical Studio) */
+[data-theme="sage-mist"] {
+  --bg: #EFF3F0;
+  --bg-subtle: #E3EAE5;
+  --surface: #FAFCFA;
+  --surface-tint: #E8EFEA;
+  --fg: #212924;
+  --fg-muted: #526058;
+  --fg-soft: #75857C;
+  --border: rgba(33, 41, 36, 0.11);
+  --border-strong: rgba(33, 41, 36, 0.21);
+  --accent: #3D6A5B;
+  --accent-hover: #305548;
+  --accent-soft: rgba(61, 106, 91, 0.11);
+  --accent-fg: #F9FBF9;
+  --moss: #8C6D53;
+  --shadow-soft: 0 16px 40px rgba(33, 41, 36, 0.065);
+  --shadow-card: 0 8px 24px rgba(33, 41, 36, 0.048);
+  --veil-bg: #E3EAE5;
+  --nav-bg: rgba(239, 243, 240, 0.92);
+  --zone-strength: #3D6A5B;
+  --zone-cardio: #8C6D53;
+  --zone-recovery: #88A89C;
+}
+
+/* Theme 3: Obsidian Warm (Soft Volcanic Charcoal Dark) */
+[data-theme="obsidian-warm"] {
+  --bg: #191817;
+  --bg-subtle: #211F1D;
+  --surface: #242220;
+  --surface-tint: #2C2926;
+  --fg: #EFECE7;
+  --fg-muted: #BEB9B1;
+  --fg-soft: #908A81;
+  --border: rgba(239, 236, 231, 0.12);
+  --border-strong: rgba(239, 236, 231, 0.24);
+  --accent: #DDA076;
+  --accent-hover: #E7B28E;
+  --accent-soft: rgba(221, 160, 118, 0.15);
+  --accent-fg: #1A1816;
+  --moss: #8FB09A;
+  --shadow-soft: 0 18px 44px rgba(0, 0, 0, 0.34);
+  --shadow-card: 0 10px 26px rgba(0, 0, 0, 0.25);
+  --veil-bg: #151413;
+  --nav-bg: rgba(25, 24, 23, 0.92);
+  --zone-strength: #DDA076;
+  --zone-cardio: #8FB09A;
+  --zone-recovery: #9F8E7F;
+}
